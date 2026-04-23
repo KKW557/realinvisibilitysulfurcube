@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "realinvisibilitysulfurcube",
+  "version": "${version}",
+  "name": "Real Invisibility: Sulfur Cube",
+  "description": "An extension plugin for Real Invisibility that does not hide the blocks inside the bodies of sulfur cubes.",
+  "authors": [
+    "557"
+  ],
+  "contact": {
+    "repo": "https://github.com/KKW557/realinvisibilitysulfurcube",
+    "issues": "https://github.com/KKW557/realinvisibilitysulfurcube/issues",
+    "homepage": "https://modrinth.com/project/kn72WQ5Y"
+  },
+  "license": "MIT",
+  "icon": "pack.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "icu.suc.kkw557.realinvisibilitysulfurcube.fabric.Main"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${fabricloader}",
+    "minecraft": ">=26.2-alpha.4",
+    "realinvisibility": ">=${realinvisibility}"
+  }
+}
